@@ -2,105 +2,105 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: dd443f8
+  head: 51ccead
   archived: false
-  latestVersion: "mcpb-v4.9.1"
-  latestRelease: "mcpb-v4.9.1"
+  latestVersion: "mcpb-v4.9.2"
+  latestRelease: "mcpb-v4.9.2"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:39:41Z
+  collectedAt: 2026-12-01T17:35:32Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-11-28
-  lastVersion: 2026-11-27
-  lastRelease: 2026-11-27
+  lastCommit: 2026-12-01
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
   lastPrerelease: 
 popularity:
-  star: 65674
+  star: 65745
   watcher: 167
-  fork: 3285
-  release: 197
+  fork: 3293
+  release: 199
   contributor: 135
-  pullRequest: 1292
-  issue: 2583
+  pullRequest: 1308
+  issue: 2588
 language:
-  TypeScript: 1720136
+  TypeScript: 1741764
   JavaScript: 12674
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 1749691
+totalBytes: 1771319
 recent:
   last30d:
-    since: 2026-10-31
-    release: 34
-    mergedPR: 162
-    openPR: 36
-    closedIssue: 108
-    openIssue: 6
-    commit: 138
-  last60d:
-    since: 2026-10-01
-    release: 70
-    mergedPR: 290
-    openPR: 37
-    closedIssue: 236
-    openIssue: 6
-    commit: 294
-  last90d:
-    since: 2026-09-01
-    release: 88
-    mergedPR: 344
-    openPR: 40
-    closedIssue: 307
+    since: 2026-11-01
+    release: 36
+    mergedPR: 160
+    openPR: 49
+    closedIssue: 110
     openIssue: 7
-    commit: 341
+    commit: 141
+  last60d:
+    since: 2026-10-02
+    release: 72
+    mergedPR: 291
+    openPR: 50
+    closedIssue: 240
+    openIssue: 7
+    commit: 297
+  last90d:
+    since: 2026-09-02
+    release: 90
+    mergedPR: 346
+    openPR: 53
+    closedIssue: 309
+    openIssue: 8
+    commit: 344
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 100
     mergedPR: 464
-    openPR: 42
-    closedIssue: 512
-    openIssue: 8
-    commit: 453
+    openPR: 55
+    closedIssue: 515
+    openIssue: 9
+    commit: 456
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 100
-    mergedPR: 687
-    openPR: 42
+    mergedPR: 690
+    openPR: 55
     closedIssue: 1664
-    openIssue: 11
-    commit: 714
+    openIssue: 12
+    commit: 717
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 100
-    mergedPR: 853
-    openPR: 42
-    closedIssue: 2568
-    openIssue: 13
-    commit: 1301
+    mergedPR: 856
+    openPR: 55
+    closedIssue: 2572
+    openIssue: 14
+    commit: 1304
 total:
-  release: 197
-  mergedPR: 853
-  openPR: 42
-  closedIssue: 2570
-  openIssue: 13
-  commit: 1301
+  release: 199
+  mergedPR: 856
+  openPR: 55
+  closedIssue: 2574
+  openIssue: 14
+  commit: 1304
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-11-30T09:39:51Z
+collectedAt: 2026-12-01T17:35:37Z
 loc:
   TypeScript:
-    code: 31033
-    comments: 2197
-    blanks: 3778
-    files: 194
+    code: 31471
+    comments: 2254
+    blanks: 3820
+    files: 197
   Yaml:
     code: 8397
     comments: 6
     blanks: 883
     files: 5
   Json:
-    code: 2817
+    code: 2818
     comments: 0
     blanks: 0
     files: 39
@@ -141,15 +141,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6422
-    blanks: 2957
+    comments: 6429
+    blanks: 2963
     files: 60
 total:
-  code: 48811
-  comments: 8901
-  blanks: 7793
-  files: 334
+  code: 49250
+  comments: 8965
+  blanks: 7841
+  files: 337
 ---
 
 ---
-{"id":460338856,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4bcDao","tag_name":"@upstash/context7-mcp@4.9.1","target_commitish":"master","name":"@upstash/context7-mcp@4.9.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-27T08:36:10Z","updated_at":"2026-11-27T08:36:51Z","published_at":"2026-11-27T08:36:51Z","assets":[],"body":"### Patch Changes\n\n- 41f84a1: The hosted HTTP server sends the version of the snapshots it holds in `X-Context7-Snapshot-Version`, so polls without a change skip the download again."}
+{"id":464522081,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4bsAth","tag_name":"@upstash/context7-mcp@4.9.2","target_commitish":"master","name":"@upstash/context7-mcp@4.9.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T09:16:30Z","updated_at":"2026-12-01T09:17:18Z","published_at":"2026-12-01T09:17:18Z","assets":[],"body":"### Patch Changes\n\n- 1783909: While a library's source is being indexed, the code tools answer with an MCP task for clients that declare the Tasks extension (`io.modelcontextprotocol/tasks`). The client waits for the index and the agent gets the real result. The Context7 API keeps the task, so the server needs no new setup. Other clients get the same answer as before.\n- 91bd0aa: The hosted HTTP server reports team skill calls (skills/list, skills/get and file reads) to the Context7 app once a minute and at shutdown, with pseudonymous caller IDs, for the Skills over MCP admin page."}

@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/upstash/context7/releases/460338856",
-  "assets_url": "https://api.github.com/repos/upstash/context7/releases/460338856/assets",
-  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/460338856/assets{?name,label}",
-  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.1",
-  "id": 460338856,
+  "url": "https://api.github.com/repos/upstash/context7/releases/464522081",
+  "assets_url": "https://api.github.com/repos/upstash/context7/releases/464522081/assets",
+  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/464522081/assets{?name,label}",
+  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.2",
+  "id": 464522081,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOPWeNc4bcDao",
-  "tag_name": "@upstash/context7-mcp@4.9.1",
+  "node_id": "RE_kwDOOPWeNc4bsAth",
+  "tag_name": "@upstash/context7-mcp@4.9.2",
   "target_commitish": "master",
-  "name": "@upstash/context7-mcp@4.9.1",
+  "name": "@upstash/context7-mcp@4.9.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-27T08:36:10Z",
-  "updated_at": "2026-11-27T08:36:51Z",
-  "published_at": "2026-11-27T08:36:51Z",
+  "created_at": "2026-12-01T09:16:30Z",
+  "updated_at": "2026-12-01T09:17:18Z",
+  "published_at": "2026-12-01T09:17:18Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.1",
-  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.1",
-  "body": "### Patch Changes\n\n- 41f84a1: The hosted HTTP server sends the version of the snapshots it holds in `X-Context7-Snapshot-Version`, so polls without a change skip the download again."
+  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.2",
+  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.2",
+  "body": "### Patch Changes\n\n- 1783909: While a library's source is being indexed, the code tools answer with an MCP task for clients that declare the Tasks extension (`io.modelcontextprotocol/tasks`). The client waits for the index and the agent gets the real result. The Context7 API keeps the task, so the server needs no new setup. Other clients get the same answer as before.\n- 91bd0aa: The hosted HTTP server reports team skill calls (skills/list, skills/get and file reads) to the Context7 app once a minute and at shutdown, with pseudonymous caller IDs, for the Skills over MCP admin page."
 }
