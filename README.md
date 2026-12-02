@@ -33,26 +33,26 @@ Total: **45,552** lines of code across **263** files in the top 5 languages.
 ## Release
 
 - **Latest**: `mcpb-v4.9.2` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 65,745 · **Forks**: 3,293 · **Open issues**: 2,588 · **Contributors**: 135
+- **Stars**: 65,796 · **Forks**: 3,299 · **Open issues**: 2,590 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 856 · **Open PRs**: 55 · **Closed issues**: 2574 · **Open issues**: 14 · **Commits**: 1304
+- **Releases**: 199 · **Merged PRs**: 857 · **Open PRs**: 57 · **Closed issues**: 2574 · **Open issues**: 16 · **Commits**: 1305
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 36 | 160 | 49 | 110 | 7 | 141 |
-| last60d | 2026-10-02 | 72 | 291 | 50 | 240 | 7 | 297 |
-| 90d | 2026-09-02 | 90 | 346 | 53 | 309 | 8 | 344 |
-| last180d | 2026-06-04 | 100 | 464 | 55 | 515 | 9 | 456 |
-| 360d | 2025-12-06 | 100 | 690 | 55 | 1664 | 12 | 717 |
-| last720d | 2024-12-11 | 100 | 856 | 55 | 2572 | 14 | 1304 |
+| 30d | 2026-11-02 | 36 | 149 | 50 | 108 | 9 | 142 |
+| last60d | 2026-10-03 | 71 | 292 | 52 | 233 | 9 | 298 |
+| 90d | 2026-09-03 | 90 | 345 | 54 | 302 | 10 | 345 |
+| last180d | 2026-06-05 | 100 | 464 | 57 | 512 | 11 | 457 |
+| 360d | 2025-12-07 | 100 | 691 | 57 | 1663 | 14 | 718 |
+| last720d | 2024-12-12 | 100 | 857 | 57 | 2572 | 16 | 1305 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for context7 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:35:44Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:17:11Z._
