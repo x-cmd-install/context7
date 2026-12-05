@@ -2,97 +2,97 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: 87db9ce
+  head: 864b5aa
   archived: false
-  latestVersion: "mcpb-v4.9.3"
-  latestRelease: "mcpb-v4.9.3"
+  latestVersion: "mcpb-v4.9.4"
+  latestRelease: "mcpb-v4.9.4"
   latestPrerelease: ""
-  collectedAt: 2026-12-04T02:49:47Z
+  collectedAt: 2026-12-05T07:55:51Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-12-03
-  lastVersion: 2026-12-03
-  lastRelease: 2026-12-03
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-04
+  lastRelease: 2026-12-04
   lastPrerelease: 
 popularity:
-  star: 65849
-  watcher: 169
-  fork: 3306
-  release: 201
+  star: 65901
+  watcher: 168
+  fork: 3310
+  release: 203
   contributor: 135
-  pullRequest: 1329
-  issue: 2594
+  pullRequest: 1343
+  issue: 2597
 language:
-  TypeScript: 1798801
+  TypeScript: 1808818
   JavaScript: 12674
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 1828356
+totalBytes: 1838373
 recent:
   last30d:
-    since: 2026-11-04
-    release: 35
-    mergedPR: 132
-    openPR: 57
-    closedIssue: 95
+    since: 2026-11-05
+    release: 37
+    mergedPR: 133
+    openPR: 61
+    closedIssue: 97
     openIssue: 12
-    commit: 149
+    commit: 156
   last60d:
-    since: 2026-10-05
-    release: 73
-    mergedPR: 297
-    openPR: 60
+    since: 2026-10-06
+    release: 74
+    mergedPR: 299
+    openPR: 67
     closedIssue: 228
     openIssue: 12
-    commit: 305
+    commit: 312
   last90d:
-    since: 2026-09-05
-    release: 89
-    mergedPR: 349
-    openPR: 61
-    closedIssue: 303
+    since: 2026-09-06
+    release: 91
+    mergedPR: 356
+    openPR: 68
+    closedIssue: 304
     openIssue: 13
-    commit: 352
+    commit: 359
   last180d:
-    since: 2026-06-07
+    since: 2026-06-08
     release: 100
-    mergedPR: 471
-    openPR: 65
-    closedIssue: 510
+    mergedPR: 475
+    openPR: 72
+    closedIssue: 514
     openIssue: 14
-    commit: 464
+    commit: 471
   last360d:
-    since: 2025-12-09
+    since: 2025-12-10
     release: 100
-    mergedPR: 697
-    openPR: 65
-    closedIssue: 1654
+    mergedPR: 704
+    openPR: 72
+    closedIssue: 1650
     openIssue: 17
-    commit: 725
+    commit: 732
   last720d:
-    since: 2024-12-14
+    since: 2024-12-15
     release: 100
-    mergedPR: 864
-    openPR: 65
-    closedIssue: 2573
+    mergedPR: 871
+    openPR: 72
+    closedIssue: 2576
     openIssue: 19
-    commit: 1312
+    commit: 1319
 total:
-  release: 201
-  mergedPR: 864
-  openPR: 65
-  closedIssue: 2575
+  release: 203
+  mergedPR: 871
+  openPR: 72
+  closedIssue: 2578
   openIssue: 19
-  commit: 1312
+  commit: 1319
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-04T02:49:51Z
+collectedAt: 2026-12-05T07:55:54Z
 loc:
   TypeScript:
-    code: 32595
-    comments: 2398
-    blanks: 3922
+    code: 32796
+    comments: 2433
+    blanks: 3934
     files: 202
   Yaml:
     code: 8397
@@ -100,7 +100,7 @@ loc:
     blanks: 883
     files: 5
   Json:
-    code: 2828
+    code: 2829
     comments: 0
     blanks: 0
     files: 39
@@ -141,15 +141,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6434
-    blanks: 2966
+    comments: 6439
+    blanks: 2969
     files: 60
 total:
-  code: 50384
-  comments: 9114
-  blanks: 7946
+  code: 50586
+  comments: 9154
+  blanks: 7961
   files: 342
 ---
 
 ---
-{"id":467619654,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4b309G","tag_name":"@upstash/context7-mcp@4.9.3","target_commitish":"master","name":"@upstash/context7-mcp@4.9.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-03T11:05:13Z","updated_at":"2026-12-03T11:06:01Z","published_at":"2026-12-03T11:06:01Z","assets":[],"body":"### Patch Changes\n\n- 30a0391: A code tool task ends as soon as the Context7 API reports its final answer. Before, a task whose index failed kept the agent waiting for up to 30 minutes.\n- 750cd0e: The server instructions now tell the agent to call Context7 before it writes any answer with code, configuration, commands, or API details from a library, runtime, tool, or service. They list the cases that agents often answer from memory and name no specific libraries. They also say when not to call (routine commands and edits, docs already fetched), what to do when Context7 has no match or returns an error, and that user and project instructions come first. `resolve-library-id` and `query-docs` now set `_meta[\"anthropic/alwaysLoad\"]`, so Claude Code loads them up front instead of deferring them behind tool search.\n- 16e5f28: The hosted server can run an A/B test of the server instructions. With `CONTEXT7_INSTRUCTIONS_EXPERIMENT=remote`, it reads the test's config (experiment ID and control share, kept in context7app's Redis) once at startup from `/api/v2/mcp/instructions-experiment`, so a change needs only a restart. The control share of callers gets the previous instructions without `alwaysLoad`; the rest get the current ones. Without the config, or when the app cannot be reached, everyone gets the previous instructions. An HMAC of the caller's own credential (the API key hash, or the user ID of an OAuth token or JWT) with `MCP_CLIENT_IP_ASSERTION_KEY` keeps each person in one arm across sessions and token refreshes. Anonymous callers get no arm. While the test runs, `tools/list` and `server/discover` are not shared across callers, API calls carry the arm as an encrypted `X-Context7-Instructions-Assertion`, and each instructions request is reported to context7app as an exposure. Stdio and self-hosted servers without the variable are not part of it. Until the rollout ends, they and every caller the test cannot place keep the previous instructions without `alwaysLoad`, so only the treatment arm of the hosted test gets the new instructions."}
+{"id":469077513,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4b9Y4J","tag_name":"@upstash/context7-mcp@4.9.4","target_commitish":"master","name":"@upstash/context7-mcp@4.9.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-04T11:35:21Z","updated_at":"2026-12-04T11:36:19Z","published_at":"2026-12-04T11:36:19Z","assets":[],"body":"### Patch Changes\n\n- 67cc4fd: The hosted server sends instructions A/B test exposures as one batch a minute, with each caller and client once a day, instead of one request per initialize.\n- 7f55f9d: The code tools take a GitHub repository in a new `repo` parameter, as `owner/repo` or its URL, and read any public GitHub repository. `libraryId` still works as an alias.\n- 6053b95: Stdio and self-hosted servers now serve the current server instructions, and `resolve-library-id`, `query-docs` and `submit-docs-feedback` set `_meta[\"anthropic/alwaysLoad\"]`, so Claude Code loads them up front. This was the treatment of the hosted instructions A/B test, where it doubled the share of Claude Code users who query docs. The previous instructions are removed. On the hosted server, the control arm of a future test gets this production text, and a test changes only the treatment arm."}
