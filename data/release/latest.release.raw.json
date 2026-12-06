@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/upstash/context7/releases/469077513",
-  "assets_url": "https://api.github.com/repos/upstash/context7/releases/469077513/assets",
-  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/469077513/assets{?name,label}",
-  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.4",
-  "id": 469077513,
+  "url": "https://api.github.com/repos/upstash/context7/releases/470681726",
+  "assets_url": "https://api.github.com/repos/upstash/context7/releases/470681726/assets",
+  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/470681726/assets{?name,label}",
+  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.5",
+  "id": 470681726,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOPWeNc4b9Y4J",
-  "tag_name": "@upstash/context7-mcp@4.9.4",
+  "node_id": "RE_kwDOOPWeNc4cDgh-",
+  "tag_name": "@upstash/context7-mcp@4.9.5",
   "target_commitish": "master",
-  "name": "@upstash/context7-mcp@4.9.4",
+  "name": "@upstash/context7-mcp@4.9.5",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-04T11:35:21Z",
-  "updated_at": "2026-12-04T11:36:19Z",
-  "published_at": "2026-12-04T11:36:19Z",
+  "created_at": "2026-12-05T21:46:53Z",
+  "updated_at": "2026-12-05T21:47:40Z",
+  "published_at": "2026-12-05T21:47:40Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.4",
-  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.4",
-  "body": "### Patch Changes\n\n- 67cc4fd: The hosted server sends instructions A/B test exposures as one batch a minute, with each caller and client once a day, instead of one request per initialize.\n- 7f55f9d: The code tools take a GitHub repository in a new `repo` parameter, as `owner/repo` or its URL, and read any public GitHub repository. `libraryId` still works as an alias.\n- 6053b95: Stdio and self-hosted servers now serve the current server instructions, and `resolve-library-id`, `query-docs` and `submit-docs-feedback` set `_meta[\"anthropic/alwaysLoad\"]`, so Claude Code loads them up front. This was the treatment of the hosted instructions A/B test, where it doubled the share of Claude Code users who query docs. The previous instructions are removed. On the hosted server, the control arm of a future test gets this production text, and a test changes only the treatment arm."
+  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.5",
+  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.5",
+  "body": "### Patch Changes\n\n- 67e9334: The hosted HTTP server counts a team skill as loaded (`load`) when an agent reads its `SKILL.md`, which is how hosts load a listed skill. Reads of the skill's other files are still file reads (`read`), and `skills/get` calls are still counted as `get`.\n- 12a2f20: The treatment arm of the hosted instructions A/B test also gets new first sentences in the `resolve-library-id` and `query-docs` descriptions. They say when to call the tool and when to skip it, so clients that hide the server instructions (Copilot CLI, Cursor, Antigravity) still see when to call. The control arm, stdio and self-hosted servers keep the current descriptions."
 }

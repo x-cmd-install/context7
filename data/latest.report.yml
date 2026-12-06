@@ -2,97 +2,97 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: 864b5aa
+  head: a620403
   archived: false
-  latestVersion: "mcpb-v4.9.4"
-  latestRelease: "mcpb-v4.9.4"
+  latestVersion: "mcpb-v4.9.5"
+  latestRelease: "mcpb-v4.9.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-05T07:55:51Z
+  collectedAt: 2026-12-06T07:43:11Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-12-04
-  lastVersion: 2026-12-04
-  lastRelease: 2026-12-04
+  lastCommit: 2026-12-05
+  lastVersion: 2026-12-05
+  lastRelease: 2026-12-05
   lastPrerelease: 
 popularity:
-  star: 65901
-  watcher: 168
-  fork: 3310
-  release: 203
+  star: 65955
+  watcher: 169
+  fork: 3316
+  release: 205
   contributor: 135
-  pullRequest: 1343
-  issue: 2597
+  pullRequest: 1347
+  issue: 2598
 language:
-  TypeScript: 1808818
+  TypeScript: 1813417
   JavaScript: 12674
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 1838373
+totalBytes: 1842972
 recent:
   last30d:
-    since: 2026-11-05
-    release: 37
-    mergedPR: 133
+    since: 2026-11-06
+    release: 39
+    mergedPR: 126
     openPR: 61
-    closedIssue: 97
-    openIssue: 12
-    commit: 156
+    closedIssue: 98
+    openIssue: 9
+    commit: 158
   last60d:
-    since: 2026-10-06
-    release: 74
-    mergedPR: 299
-    openPR: 67
-    closedIssue: 228
-    openIssue: 12
-    commit: 312
-  last90d:
-    since: 2026-09-06
-    release: 91
-    mergedPR: 356
+    since: 2026-10-07
+    release: 76
+    mergedPR: 295
     openPR: 68
-    closedIssue: 304
-    openIssue: 13
-    commit: 359
+    closedIssue: 226
+    openIssue: 9
+    commit: 314
+  last90d:
+    since: 2026-09-07
+    release: 93
+    mergedPR: 357
+    openPR: 69
+    closedIssue: 306
+    openIssue: 10
+    commit: 361
   last180d:
-    since: 2026-06-08
+    since: 2026-06-09
     release: 100
-    mergedPR: 475
-    openPR: 72
-    closedIssue: 514
-    openIssue: 14
-    commit: 471
+    mergedPR: 471
+    openPR: 73
+    closedIssue: 516
+    openIssue: 11
+    commit: 473
   last360d:
-    since: 2025-12-10
+    since: 2025-12-11
     release: 100
-    mergedPR: 704
-    openPR: 72
-    closedIssue: 1650
-    openIssue: 17
-    commit: 732
+    mergedPR: 706
+    openPR: 73
+    closedIssue: 1648
+    openIssue: 14
+    commit: 734
   last720d:
-    since: 2024-12-15
+    since: 2024-12-16
     release: 100
-    mergedPR: 871
-    openPR: 72
-    closedIssue: 2576
-    openIssue: 19
-    commit: 1319
+    mergedPR: 874
+    openPR: 73
+    closedIssue: 2580
+    openIssue: 16
+    commit: 1322
 total:
-  release: 203
-  mergedPR: 871
-  openPR: 72
-  closedIssue: 2578
-  openIssue: 19
-  commit: 1319
+  release: 205
+  mergedPR: 874
+  openPR: 73
+  closedIssue: 2582
+  openIssue: 16
+  commit: 1322
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-05T07:55:54Z
+collectedAt: 2026-12-06T07:43:15Z
 loc:
   TypeScript:
-    code: 32796
-    comments: 2433
-    blanks: 3934
+    code: 32887
+    comments: 2451
+    blanks: 3939
     files: 202
   Yaml:
     code: 8397
@@ -141,15 +141,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6439
-    blanks: 2969
+    comments: 6443
+    blanks: 2972
     files: 60
 total:
-  code: 50586
-  comments: 9154
-  blanks: 7961
+  code: 50677
+  comments: 9176
+  blanks: 7969
   files: 342
 ---
 
 ---
-{"id":469077513,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4b9Y4J","tag_name":"@upstash/context7-mcp@4.9.4","target_commitish":"master","name":"@upstash/context7-mcp@4.9.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-04T11:35:21Z","updated_at":"2026-12-04T11:36:19Z","published_at":"2026-12-04T11:36:19Z","assets":[],"body":"### Patch Changes\n\n- 67cc4fd: The hosted server sends instructions A/B test exposures as one batch a minute, with each caller and client once a day, instead of one request per initialize.\n- 7f55f9d: The code tools take a GitHub repository in a new `repo` parameter, as `owner/repo` or its URL, and read any public GitHub repository. `libraryId` still works as an alias.\n- 6053b95: Stdio and self-hosted servers now serve the current server instructions, and `resolve-library-id`, `query-docs` and `submit-docs-feedback` set `_meta[\"anthropic/alwaysLoad\"]`, so Claude Code loads them up front. This was the treatment of the hosted instructions A/B test, where it doubled the share of Claude Code users who query docs. The previous instructions are removed. On the hosted server, the control arm of a future test gets this production text, and a test changes only the treatment arm."}
+{"id":470681726,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4cDgh-","tag_name":"@upstash/context7-mcp@4.9.5","target_commitish":"master","name":"@upstash/context7-mcp@4.9.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-05T21:46:53Z","updated_at":"2026-12-05T21:47:40Z","published_at":"2026-12-05T21:47:40Z","assets":[],"body":"### Patch Changes\n\n- 67e9334: The hosted HTTP server counts a team skill as loaded (`load`) when an agent reads its `SKILL.md`, which is how hosts load a listed skill. Reads of the skill's other files are still file reads (`read`), and `skills/get` calls are still counted as `get`.\n- 12a2f20: The treatment arm of the hosted instructions A/B test also gets new first sentences in the `resolve-library-id` and `query-docs` descriptions. They say when to call the tool and when to skip it, so clients that hide the server instructions (Copilot CLI, Cursor, Antigravity) still see when to call. The control arm, stdio and self-hosted servers keep the current descriptions."}
