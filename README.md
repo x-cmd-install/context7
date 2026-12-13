@@ -37,22 +37,22 @@ Total: **47,838** lines of code across **276** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 66,291 · **Forks**: 3,346 · **Open issues**: 2,619 · **Contributors**: 137
+- **Stars**: 66,340 · **Forks**: 3,354 · **Open issues**: 2,621 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 215 · **Merged PRs**: 915 · **Open PRs**: 89 · **Closed issues**: 2601 · **Open issues**: 18 · **Commits**: 1363
+- **Releases**: 215 · **Merged PRs**: 915 · **Open PRs**: 92 · **Closed issues**: 2603 · **Open issues**: 18 · **Commits**: 1363
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 43 | 124 | 71 | 98 | 10 | 138 |
-| last60d | 2026-10-13 | 71 | 314 | 84 | 218 | 11 | 319 |
-| 90d | 2026-09-13 | 93 | 389 | 84 | 309 | 12 | 390 |
-| last180d | 2026-06-15 | 100 | 504 | 89 | 518 | 13 | 497 |
-| 360d | 2025-12-17 | 100 | 741 | 89 | 1627 | 16 | 769 |
-| last720d | 2024-12-22 | 100 | 915 | 89 | 2599 | 18 | 1363 |
+| 30d | 2026-11-13 | 38 | 120 | 72 | 96 | 10 | 103 |
+| last60d | 2026-10-14 | 63 | 312 | 87 | 215 | 11 | 295 |
+| 90d | 2026-09-14 | 93 | 387 | 87 | 310 | 12 | 383 |
+| last180d | 2026-06-16 | 100 | 502 | 92 | 512 | 13 | 486 |
+| 360d | 2025-12-18 | 100 | 741 | 92 | 1621 | 16 | 766 |
+| last720d | 2024-12-23 | 100 | 915 | 92 | 2601 | 18 | 1363 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for context7 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:27:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:48:11Z._
