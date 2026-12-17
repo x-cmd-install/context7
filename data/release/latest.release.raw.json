@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/upstash/context7/releases/483635562",
-  "assets_url": "https://api.github.com/repos/upstash/context7/releases/483635562/assets",
-  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/483635562/assets{?name,label}",
-  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.10",
-  "id": 483635562,
+  "url": "https://api.github.com/repos/upstash/context7/releases/484848464",
+  "assets_url": "https://api.github.com/repos/upstash/context7/releases/484848464/assets",
+  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/484848464/assets{?name,label}",
+  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.13",
+  "id": 484848464,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOPWeNc4c07Fq",
-  "tag_name": "@upstash/context7-mcp@4.9.10",
+  "node_id": "RE_kwDOOPWeNc4c5jNQ",
+  "tag_name": "@upstash/context7-mcp@4.9.13",
   "target_commitish": "master",
-  "name": "@upstash/context7-mcp@4.9.10",
+  "name": "@upstash/context7-mcp@4.9.13",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-15T17:40:37Z",
-  "updated_at": "2026-12-15T17:41:24Z",
-  "published_at": "2026-12-15T17:41:24Z",
+  "created_at": "2026-12-16T13:29:55Z",
+  "updated_at": "2026-12-16T13:30:29Z",
+  "published_at": "2026-12-16T13:30:29Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.10",
-  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.10",
-  "body": "### Patch Changes\n\n- eced010: While a repository's source is being indexed, the code tools keep the server's note on how long indexing has run, and say when to call again and for how long, instead of asking for exactly one more call.\n- 6c38baf: Add call navigation, impact analysis, behavior search and module maps to the experimental tools. Enable Code navigation in the dashboard or use the existing experimental flag. Documentation defaults stay unchanged.\n- 9ff8295: Add the experimental `diff-code` MCP tool and the `ctx7 diff` command: compare a library's source code between two git tags (changed exported symbols, changed files or the unified diff)."
+  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.13",
+  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.13",
+  "body": "### Patch Changes\n\n- 902ba20: Report successful tool listings and the known tools they contain in Prometheus.\n- 699edbf: Use `view: \"sites\"` on experimental `analyze-impact` to inspect individual calls. Set `include_targets: true` on `search-code` to follow graph links from lexical results.\n- c224571: Attribute MCP requests on /mcp/oauth to the OAuth route in telemetry.\n- 5b93b67: Validate find-symbol options and let agents select a reference target independently of the files they search."
 }
