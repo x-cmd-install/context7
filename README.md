@@ -32,27 +32,27 @@ Total: **50,411** lines of code across **280** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `mcpb-v4.9.13` (2026-12-16)
+- **Latest**: `mcpb-v4.9.14` (2026-12-17)
 - **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 66,531 · **Forks**: 3,385 · **Open issues**: 2,647 · **Contributors**: 137
+- **Stars**: 66,578 · **Forks**: 3,390 · **Open issues**: 2,655 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 225 · **Merged PRs**: 938 · **Open PRs**: 122 · **Closed issues**: 2629 · **Open issues**: 18 · **Commits**: 1386
+- **Releases**: 227 · **Merged PRs**: 940 · **Open PRs**: 132 · **Closed issues**: 2632 · **Open issues**: 23 · **Commits**: 1388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 43 | 122 | 95 | 108 | 11 | 126 |
-| last60d | 2026-10-18 | 69 | 321 | 117 | 216 | 11 | 318 |
-| 90d | 2026-09-18 | 100 | 399 | 117 | 332 | 12 | 406 |
-| last180d | 2026-06-20 | 100 | 518 | 122 | 530 | 13 | 509 |
-| 360d | 2025-12-22 | 100 | 760 | 122 | 1635 | 16 | 789 |
-| last720d | 2024-12-27 | 100 | 938 | 122 | 2627 | 18 | 1386 |
+| 30d | 2026-11-18 | 39 | 123 | 102 | 102 | 16 | 128 |
+| last60d | 2026-10-19 | 71 | 312 | 127 | 214 | 16 | 320 |
+| 90d | 2026-09-19 | 100 | 401 | 127 | 334 | 17 | 408 |
+| last180d | 2026-06-21 | 100 | 520 | 132 | 528 | 18 | 511 |
+| 360d | 2025-12-23 | 100 | 762 | 132 | 1633 | 21 | 791 |
+| last720d | 2024-12-28 | 100 | 940 | 132 | 2630 | 23 | 1388 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for context7 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:21:24Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:44Z._
