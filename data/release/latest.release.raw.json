@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/upstash/context7/releases/487933101",
-  "assets_url": "https://api.github.com/repos/upstash/context7/releases/487933101/assets",
-  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/487933101/assets{?name,label}",
-  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.15",
-  "id": 487933101,
+  "url": "https://api.github.com/repos/upstash/context7/releases/492972182",
+  "assets_url": "https://api.github.com/repos/upstash/context7/releases/492972182/assets",
+  "upload_url": "https://uploads.github.com/repos/upstash/context7/releases/492972182/assets{?name,label}",
+  "html_url": "https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.19",
+  "id": 492972182,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOPWeNc4dFUSt",
-  "tag_name": "@upstash/context7-mcp@4.9.15",
+  "node_id": "RE_kwDOOPWeNc4dYiiW",
+  "tag_name": "@upstash/context7-mcp@4.9.19",
   "target_commitish": "master",
-  "name": "@upstash/context7-mcp@4.9.15",
+  "name": "@upstash/context7-mcp@4.9.19",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-18T13:26:01Z",
-  "updated_at": "2026-12-18T13:26:49Z",
-  "published_at": "2026-12-18T13:26:49Z",
+  "created_at": "2026-12-22T14:22:10Z",
+  "updated_at": "2026-12-22T14:22:47Z",
+  "published_at": "2026-12-22T14:22:47Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.15",
-  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.15",
-  "body": "### Patch Changes\n\n- b7ede8a: Allow experimental `grep-code` users to set `include_owner` to show enclosing declarations for matching lines when available.\n- bc644c3: Keep experimental source tools on the requested repository, revision and file. Report conflicting selectors and unsupported grep options. Preserve full read ranges so the API can suggest the next page after 200 lines.\n- 4bdf23e: Remove the experimental code navigation tools: `find-calls`, `find-callers`, `find-callees`, `trace-call-path`, `search-code`, `analyze-impact` and `get-repo-map`. The source code tools `grep-code`, `glob-code`, `read-code` and `find-symbol` stay. The `behavior` search of `grep-code` and the `implementations` operation of `find-symbol` came only with code navigation, so they go too. A saved `code-navigation` choice now turns on these source code tools.\n- 368e827: Describe a bare major or major.minor `fromVersion` and `toVersion` of the upgrade guide as the newest release of that line, as the API reads them\n- 5d81787: Reject invalid repository selectors and conflicting revisions before a code lookup. The experimental `grep-code` tool now rejects line ranges in `path` and directs callers to `read-code`."
+  "tarball_url": "https://api.github.com/repos/upstash/context7/tarball/@upstash/context7-mcp@4.9.19",
+  "zipball_url": "https://api.github.com/repos/upstash/context7/zipball/@upstash/context7-mcp@4.9.19",
+  "body": "### Patch Changes\n\n- abb51f9: Show the native sign-in button in Claude Code Desktop when an anonymous caller reaches the monthly limit.\n- 1fbc427: The experimental `submit-docs-feedback` tool now asks agents to describe the result in their own words and avoid quoting the user.\n- 4dd5c28: Start native sign-in in OpenCode 2 and Oh My Pi when an anonymous caller reaches the monthly limit."
 }
