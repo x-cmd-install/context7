@@ -2,97 +2,97 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: 6bbb0fa
+  head: 3925157
   archived: false
-  latestVersion: "mcpb-v4.9.19"
-  latestRelease: "mcpb-v4.9.19"
+  latestVersion: "mcpb-v4.9.20"
+  latestRelease: "mcpb-v4.9.20"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:12:22Z
+  collectedAt: 2026-12-27T05:52:39Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-12-24
-  lastVersion: 2026-12-22
-  lastRelease: 2026-12-22
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 66926
+  star: 66995
   watcher: 177
-  fork: 3427
-  release: 241
+  fork: 3430
+  release: 244
   contributor: 138
-  pullRequest: 1561
-  issue: 2691
+  pullRequest: 1570
+  issue: 2702
 language:
-  TypeScript: 2125355
+  TypeScript: 2134179
   JavaScript: 13933
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 2156169
+totalBytes: 2164993
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-27
     release: 49
-    mergedPR: 149
-    openPR: 51
-    closedIssue: 95
-    openIssue: 26
-    commit: 157
+    mergedPR: 145
+    openPR: 52
+    closedIssue: 98
+    openIssue: 32
+    commit: 161
   last60d:
-    since: 2026-10-26
-    release: 78
-    mergedPR: 328
-    openPR: 64
-    closedIssue: 218
-    openIssue: 28
-    commit: 338
+    since: 2026-10-28
+    release: 81
+    mergedPR: 318
+    openPR: 66
+    closedIssue: 209
+    openIssue: 34
+    commit: 342
   last90d:
-    since: 2026-09-26
+    since: 2026-09-28
     release: 100
-    mergedPR: 446
-    openPR: 65
-    closedIssue: 343
-    openIssue: 28
-    commit: 453
+    mergedPR: 447
+    openPR: 67
+    closedIssue: 345
+    openIssue: 34
+    commit: 457
   last180d:
-    since: 2026-06-28
+    since: 2026-06-30
     release: 100
-    mergedPR: 569
-    openPR: 65
+    mergedPR: 571
+    openPR: 67
     closedIssue: 534
-    openIssue: 30
-    commit: 561
+    openIssue: 36
+    commit: 565
   last360d:
-    since: 2025-12-30
+    since: 2026-01-01
     release: 100
-    mergedPR: 815
-    openPR: 65
-    closedIssue: 1627
-    openIssue: 33
-    commit: 836
+    mergedPR: 811
+    openPR: 67
+    closedIssue: 1626
+    openIssue: 39
+    commit: 840
   last720d:
-    since: 2025-01-04
+    since: 2025-01-06
     release: 100
-    mergedPR: 996
-    openPR: 65
-    closedIssue: 2654
-    openIssue: 35
-    commit: 1444
+    mergedPR: 1000
+    openPR: 67
+    closedIssue: 2659
+    openIssue: 41
+    commit: 1448
 total:
-  release: 241
-  mergedPR: 996
-  openPR: 65
-  closedIssue: 2656
-  openIssue: 35
-  commit: 1444
+  release: 244
+  mergedPR: 1000
+  openPR: 67
+  closedIssue: 2661
+  openIssue: 41
+  commit: 1448
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-25T06:12:28Z
+collectedAt: 2026-12-27T05:52:42Z
 loc:
   TypeScript:
-    code: 39590
-    comments: 2926
-    blanks: 4429
+    code: 39760
+    comments: 2945
+    blanks: 4442
     files: 232
   Yaml:
     code: 8421
@@ -141,15 +141,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6589
-    blanks: 3073
+    comments: 6611
+    blanks: 3084
     files: 60
 total:
-  code: 57638
-  comments: 9804
-  blanks: 8562
+  code: 57808
+  comments: 9845
+  blanks: 8586
   files: 373
 ---
 
 ---
-{"id":492972182,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4dYiiW","tag_name":"@upstash/context7-mcp@4.9.19","target_commitish":"master","name":"@upstash/context7-mcp@4.9.19","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-22T14:22:10Z","updated_at":"2026-12-22T14:22:47Z","published_at":"2026-12-22T14:22:47Z","assets":[],"body":"### Patch Changes\n\n- abb51f9: Show the native sign-in button in Claude Code Desktop when an anonymous caller reaches the monthly limit.\n- 1fbc427: The experimental `submit-docs-feedback` tool now asks agents to describe the result in their own words and avoid quoting the user.\n- 4dd5c28: Start native sign-in in OpenCode 2 and Oh My Pi when an anonymous caller reaches the monthly limit."}
+{"id":497233326,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4doy2u","tag_name":"@upstash/context7-mcp@4.9.20","target_commitish":"master","name":"@upstash/context7-mcp@4.9.20","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T11:00:54Z","updated_at":"2026-12-25T11:01:32Z","published_at":"2026-12-25T11:01:32Z","assets":[],"body":"### Patch Changes\n\n- bcba361: Show the native sign-in prompt in the Claude Code CLI (2.1.349 and later) when an anonymous caller reaches the hosted monthly limit.\n- 6bbb0fa: Start sign-in in GitHub Copilot CLI when an anonymous caller reaches the hosted monthly limit.\n- abd1e4b: The experimental `grep-code` tool accepts up to 100 lines for `-A`, `-B` and `-C`, and `ctx7 code -C` accepts up to 100 for a grep, instead of 10. The API must accept more than 10 lines first: Context7 Cloud and any custom `CONTEXT7_API_URL`.\n- 767eb78: The experimental `grep-code` tool takes `-o` (only the matching text) and `-v` (the lines that do not match), and accepts a list of up to 4 paths, as ripgrep does.\n- f7c1049: Match the file lists of ripgrep 15.1 for every `type` of `grep-code`, add the types `sh`, `toml`, `html`, `css` and `vue`, and accept the argument names of other agents' grep tools, flags sent as text, and lists of globs.\n- c8bbefa: The hosted server logs the argument names, never the values, of an experimental code tool call that it refuses.\n- 3408924: The experimental `read-code` tool accepts a line range in `file_path` together with a different `limit`. It reads the shorter of the two and says so, instead of refusing the call. Its description now states the 8,000-character limit of a read without a line range.\n- 65169f9: Read client names with spaces from the user agent, so hosted VS Code requests carry their client name."}
