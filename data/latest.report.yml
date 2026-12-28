@@ -7,7 +7,7 @@ about:
   latestVersion: "mcpb-v4.9.20"
   latestRelease: "mcpb-v4.9.20"
   latestPrerelease: ""
-  collectedAt: 2026-12-27T05:52:39Z
+  collectedAt: 2026-12-28T06:46:44Z
 timeline:
   created: 2025-03-26
   lastCommit: 2026-12-25
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 66995
+  star: 67048
   watcher: 177
-  fork: 3430
+  fork: 3434
   release: 244
-  contributor: 138
+  contributor: 137
   pullRequest: 1570
-  issue: 2702
+  issue: 2704
 language:
   TypeScript: 2134179
   JavaScript: 13933
@@ -31,63 +31,63 @@ language:
 totalBytes: 2164993
 recent:
   last30d:
-    since: 2026-11-27
-    release: 49
-    mergedPR: 145
+    since: 2026-11-28
+    release: 47
+    mergedPR: 143
     openPR: 52
     closedIssue: 98
-    openIssue: 32
-    commit: 161
+    openIssue: 29
+    commit: 136
   last60d:
-    since: 2026-10-28
+    since: 2026-10-29
     release: 81
     mergedPR: 318
     openPR: 66
-    closedIssue: 209
-    openIssue: 34
-    commit: 342
+    closedIssue: 211
+    openIssue: 32
+    commit: 307
   last90d:
-    since: 2026-09-28
+    since: 2026-09-29
     release: 100
-    mergedPR: 447
+    mergedPR: 444
     openPR: 67
-    closedIssue: 345
-    openIssue: 34
-    commit: 457
+    closedIssue: 344
+    openIssue: 32
+    commit: 447
   last180d:
-    since: 2026-06-30
+    since: 2026-07-01
     release: 100
     mergedPR: 571
     openPR: 67
-    closedIssue: 534
-    openIssue: 36
-    commit: 565
+    closedIssue: 537
+    openIssue: 34
+    commit: 559
   last360d:
-    since: 2026-01-01
+    since: 2026-01-02
     release: 100
-    mergedPR: 811
+    mergedPR: 809
     openPR: 67
-    closedIssue: 1626
-    openIssue: 39
-    commit: 840
+    closedIssue: 1627
+    openIssue: 37
+    commit: 823
   last720d:
-    since: 2025-01-06
+    since: 2025-01-07
     release: 100
     mergedPR: 1000
     openPR: 67
-    closedIssue: 2659
-    openIssue: 41
+    closedIssue: 2663
+    openIssue: 39
     commit: 1448
 total:
   release: 244
   mergedPR: 1000
   openPR: 67
-  closedIssue: 2661
-  openIssue: 41
+  closedIssue: 2665
+  openIssue: 39
   commit: 1448
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-27T05:52:42Z
+collectedAt: 2026-12-28T06:46:48Z
 loc:
   TypeScript:
     code: 39760
