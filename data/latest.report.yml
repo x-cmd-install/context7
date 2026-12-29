@@ -2,98 +2,98 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: 3925157
+  head: b7915d6
   archived: false
   latestVersion: "mcpb-v4.9.20"
   latestRelease: "mcpb-v4.9.20"
   latestPrerelease: ""
-  collectedAt: 2026-12-28T06:46:44Z
+  collectedAt: 2026-12-29T07:20:12Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-12-25
+  lastCommit: 2026-12-28
   lastVersion: 2026-12-25
   lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 67048
+  star: 67107
   watcher: 177
-  fork: 3434
+  fork: 3440
   release: 244
   contributor: 137
-  pullRequest: 1570
-  issue: 2704
+  pullRequest: 1578
+  issue: 2714
 language:
-  TypeScript: 2134179
+  TypeScript: 2155395
   JavaScript: 13933
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 2164993
+totalBytes: 2186209
 recent:
   last30d:
-    since: 2026-11-28
+    since: 2026-11-29
     release: 47
-    mergedPR: 143
-    openPR: 52
-    closedIssue: 98
-    openIssue: 29
-    commit: 136
-  last60d:
-    since: 2026-10-29
-    release: 81
-    mergedPR: 318
-    openPR: 66
-    closedIssue: 211
-    openIssue: 32
-    commit: 307
-  last90d:
-    since: 2026-09-29
-    release: 100
-    mergedPR: 444
-    openPR: 67
-    closedIssue: 344
-    openIssue: 32
-    commit: 447
-  last180d:
-    since: 2026-07-01
-    release: 100
-    mergedPR: 571
-    openPR: 67
-    closedIssue: 537
+    mergedPR: 147
+    openPR: 55
+    closedIssue: 101
     openIssue: 34
-    commit: 559
-  last360d:
-    since: 2026-01-02
-    release: 100
-    mergedPR: 809
-    openPR: 67
-    closedIssue: 1627
+    commit: 140
+  last60d:
+    since: 2026-10-30
+    release: 81
+    mergedPR: 313
+    openPR: 69
+    closedIssue: 213
     openIssue: 37
-    commit: 823
-  last720d:
-    since: 2025-01-07
+    commit: 311
+  last90d:
+    since: 2026-09-30
     release: 100
-    mergedPR: 1000
-    openPR: 67
-    closedIssue: 2663
+    mergedPR: 447
+    openPR: 70
+    closedIssue: 343
+    openIssue: 37
+    commit: 451
+  last180d:
+    since: 2026-07-02
+    release: 100
+    mergedPR: 574
+    openPR: 70
+    closedIssue: 539
     openIssue: 39
-    commit: 1448
+    commit: 563
+  last360d:
+    since: 2026-01-03
+    release: 100
+    mergedPR: 813
+    openPR: 70
+    closedIssue: 1631
+    openIssue: 42
+    commit: 827
+  last720d:
+    since: 2025-01-08
+    release: 100
+    mergedPR: 1004
+    openPR: 70
+    closedIssue: 2668
+    openIssue: 44
+    commit: 1452
 total:
   release: 244
-  mergedPR: 1000
-  openPR: 67
-  closedIssue: 2665
-  openIssue: 39
-  commit: 1448
+  mergedPR: 1004
+  openPR: 70
+  closedIssue: 2670
+  openIssue: 44
+  commit: 1452
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-28T06:46:48Z
+collectedAt: 2026-12-29T07:20:17Z
 loc:
   TypeScript:
-    code: 39760
-    comments: 2945
-    blanks: 4442
-    files: 232
+    code: 40168
+    comments: 3002
+    blanks: 4483
+    files: 234
   Yaml:
     code: 8421
     comments: 6
@@ -145,10 +145,10 @@ loc:
     blanks: 3084
     files: 60
 total:
-  code: 57808
-  comments: 9845
-  blanks: 8586
-  files: 373
+  code: 58216
+  comments: 9902
+  blanks: 8627
+  files: 375
 ---
 
 ---
