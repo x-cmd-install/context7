@@ -2,97 +2,97 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: b7915d6
+  head: 65ac339
   archived: false
-  latestVersion: "mcpb-v4.9.20"
-  latestRelease: "mcpb-v4.9.20"
+  latestVersion: "mcpb-v4.9.21"
+  latestRelease: "mcpb-v4.9.21"
   latestPrerelease: ""
-  collectedAt: 2026-12-29T07:20:12Z
+  collectedAt: 2026-12-30T06:38:43Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-12-28
-  lastVersion: 2026-12-25
-  lastRelease: 2026-12-25
+  lastCommit: 2026-12-29
+  lastVersion: 2026-12-29
+  lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 67107
+  star: 67142
   watcher: 177
-  fork: 3440
-  release: 244
+  fork: 3444
+  release: 246
   contributor: 137
-  pullRequest: 1578
-  issue: 2714
+  pullRequest: 1581
+  issue: 2719
 language:
-  TypeScript: 2155395
+  TypeScript: 2157510
   JavaScript: 13933
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 2186209
+totalBytes: 2188324
 recent:
   last30d:
-    since: 2026-11-29
-    release: 47
+    since: 2026-11-30
+    release: 49
     mergedPR: 147
     openPR: 55
-    closedIssue: 101
-    openIssue: 34
-    commit: 140
+    closedIssue: 98
+    openIssue: 37
+    commit: 142
   last60d:
-    since: 2026-10-30
-    release: 81
-    mergedPR: 313
-    openPR: 69
-    closedIssue: 213
-    openIssue: 37
-    commit: 311
-  last90d:
-    since: 2026-09-30
-    release: 100
-    mergedPR: 447
+    since: 2026-10-31
+    release: 83
+    mergedPR: 315
     openPR: 70
-    closedIssue: 343
-    openIssue: 37
-    commit: 451
+    closedIssue: 212
+    openIssue: 40
+    commit: 313
+  last90d:
+    since: 2026-10-01
+    release: 100
+    mergedPR: 443
+    openPR: 71
+    closedIssue: 340
+    openIssue: 40
+    commit: 453
   last180d:
-    since: 2026-07-02
+    since: 2026-07-03
     release: 100
     mergedPR: 574
-    openPR: 70
-    closedIssue: 539
-    openIssue: 39
-    commit: 563
-  last360d:
-    since: 2026-01-03
-    release: 100
-    mergedPR: 813
-    openPR: 70
-    closedIssue: 1631
+    openPR: 71
+    closedIssue: 535
     openIssue: 42
-    commit: 827
-  last720d:
-    since: 2025-01-08
+    commit: 565
+  last360d:
+    since: 2026-01-04
     release: 100
-    mergedPR: 1004
-    openPR: 70
-    closedIssue: 2668
-    openIssue: 44
-    commit: 1452
+    mergedPR: 815
+    openPR: 71
+    closedIssue: 1630
+    openIssue: 45
+    commit: 829
+  last720d:
+    since: 2025-01-09
+    release: 100
+    mergedPR: 1006
+    openPR: 71
+    closedIssue: 2670
+    openIssue: 47
+    commit: 1454
 total:
-  release: 244
-  mergedPR: 1004
-  openPR: 70
-  closedIssue: 2670
-  openIssue: 44
-  commit: 1452
+  release: 246
+  mergedPR: 1006
+  openPR: 71
+  closedIssue: 2672
+  openIssue: 47
+  commit: 1454
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-29T07:20:17Z
+collectedAt: 2026-12-30T06:38:48Z
 loc:
   TypeScript:
-    code: 40168
-    comments: 3002
-    blanks: 4483
+    code: 40199
+    comments: 3009
+    blanks: 4490
     files: 234
   Yaml:
     code: 8421
@@ -141,15 +141,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6611
-    blanks: 3084
+    comments: 6616
+    blanks: 3087
     files: 60
 total:
-  code: 58216
-  comments: 9902
-  blanks: 8627
+  code: 58247
+  comments: 9914
+  blanks: 8637
   files: 375
 ---
 
 ---
-{"id":497233326,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4doy2u","tag_name":"@upstash/context7-mcp@4.9.20","target_commitish":"master","name":"@upstash/context7-mcp@4.9.20","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T11:00:54Z","updated_at":"2026-12-25T11:01:32Z","published_at":"2026-12-25T11:01:32Z","assets":[],"body":"### Patch Changes\n\n- bcba361: Show the native sign-in prompt in the Claude Code CLI (2.1.349 and later) when an anonymous caller reaches the hosted monthly limit.\n- 6bbb0fa: Start sign-in in GitHub Copilot CLI when an anonymous caller reaches the hosted monthly limit.\n- abd1e4b: The experimental `grep-code` tool accepts up to 100 lines for `-A`, `-B` and `-C`, and `ctx7 code -C` accepts up to 100 for a grep, instead of 10. The API must accept more than 10 lines first: Context7 Cloud and any custom `CONTEXT7_API_URL`.\n- 767eb78: The experimental `grep-code` tool takes `-o` (only the matching text) and `-v` (the lines that do not match), and accepts a list of up to 4 paths, as ripgrep does.\n- f7c1049: Match the file lists of ripgrep 15.1 for every `type` of `grep-code`, add the types `sh`, `toml`, `html`, `css` and `vue`, and accept the argument names of other agents' grep tools, flags sent as text, and lists of globs.\n- c8bbefa: The hosted server logs the argument names, never the values, of an experimental code tool call that it refuses.\n- 3408924: The experimental `read-code` tool accepts a line range in `file_path` together with a different `limit`. It reads the shorter of the two and says so, instead of refusing the call. Its description now states the 8,000-character limit of a read without a line range.\n- 65169f9: Read client names with spaces from the user agent, so hosted VS Code requests carry their client name."}
+{"id":502147316,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4d7ij0","tag_name":"@upstash/context7-mcp@4.9.21","target_commitish":"master","name":"@upstash/context7-mcp@4.9.21","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-29T09:26:55Z","updated_at":"2026-12-29T09:27:40Z","published_at":"2026-12-29T09:27:40Z","assets":[],"body":"### Patch Changes\n\n- 0140d29: Add `query` to `get-upgrade-guide`: the tool returns only the changes that match it, or a short overview of the whole upgrade, instead of long pages.\n- 0787f1a: The hosted instructions A/B test leaves out callers with experimental tools: they keep the instructions of those tools.\n- b7915d6: The hosted server can give an experimental tool to a percentage of the callers who did not turn on any. Each tool's percentage starts at 0.","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
