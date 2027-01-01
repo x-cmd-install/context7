@@ -14,12 +14,12 @@ x install context7
 
 ## Code insight
 
-Total: **54,572** lines of code across **303** files in the top 5 languages.
+Total: **54,209** lines of code across **305** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 40,221 | 3,008 | 4,499 | 236 |
-| Yaml | 8,421 | 6 | 883 | 5 |
+| TypeScript | 40,389 | 3,034 | 4,522 | 238 |
+| Yaml | 7,890 | 7 | 846 | 5 |
 | Json | 2,995 | 0 | 0 | 39 |
 | Tsx | 2,065 | 88 | 91 | 8 |
 | JavaScript | 465 | 64 | 16 | 15 |
@@ -32,27 +32,27 @@ Total: **54,572** lines of code across **303** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `mcpb-v4.9.21` (2026-12-29)
-- **Last commit**: 2026-12-30
+- **Latest**: `mcpb-v4.9.22` (2026-12-31)
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 67,187 · **Forks**: 3,446 · **Open issues**: 2,726 · **Contributors**: 137
+- **Stars**: 67,224 · **Forks**: 3,455 · **Open issues**: 2,729 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 246 · **Merged PRs**: 1008 · **Open PRs**: 73 · **Closed issues**: 2686 · **Open issues**: 40 · **Commits**: 1456
+- **Releases**: 251 · **Merged PRs**: 1014 · **Open PRs**: 86 · **Closed issues**: 2690 · **Open issues**: 39 · **Commits**: 1462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 49 | 148 | 54 | 112 | 29 | 144 |
-| last60d | 2026-11-01 | 83 | 312 | 72 | 224 | 33 | 315 |
-| 90d | 2026-10-02 | 100 | 443 | 73 | 354 | 33 | 455 |
-| last180d | 2026-07-04 | 100 | 575 | 73 | 547 | 35 | 567 |
-| 360d | 2026-01-05 | 100 | 816 | 73 | 1638 | 38 | 831 |
-| last720d | 2025-01-10 | 100 | 1008 | 73 | 2684 | 40 | 1456 |
+| 30d | 2026-12-02 | 52 | 152 | 69 | 114 | 28 | 150 |
+| last60d | 2026-11-02 | 88 | 306 | 85 | 226 | 32 | 321 |
+| 90d | 2026-10-03 | 100 | 449 | 86 | 351 | 32 | 461 |
+| last180d | 2026-07-05 | 100 | 581 | 86 | 550 | 34 | 573 |
+| 360d | 2026-01-06 | 100 | 822 | 86 | 1638 | 37 | 837 |
+| last720d | 2025-01-11 | 100 | 1014 | 86 | 2688 | 39 | 1462 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for context7 lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:34:00Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:02:41Z._
