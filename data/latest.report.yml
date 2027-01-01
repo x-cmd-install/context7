@@ -2,102 +2,102 @@ about:
   description: "Context7 Platform -- Up-to-date docs for AI agents"
   license: MIT
   homepage: https://context7.com
-  head: 98a38b7
+  head: b289978
   archived: false
-  latestVersion: "mcpb-v4.9.21"
-  latestRelease: "mcpb-v4.9.21"
+  latestVersion: "mcpb-v4.9.22"
+  latestRelease: "mcpb-v4.9.22"
   latestPrerelease: ""
-  collectedAt: 2026-12-31T06:33:47Z
+  collectedAt: 2027-01-01T07:02:34Z
 timeline:
   created: 2025-03-26
-  lastCommit: 2026-12-30
-  lastVersion: 2026-12-29
-  lastRelease: 2026-12-29
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
   lastPrerelease: 
 popularity:
-  star: 67187
+  star: 67224
   watcher: 175
-  fork: 3446
-  release: 246
+  fork: 3455
+  release: 251
   contributor: 137
-  pullRequest: 1586
-  issue: 2726
+  pullRequest: 1607
+  issue: 2729
 language:
-  TypeScript: 2158155
+  TypeScript: 2168470
   JavaScript: 13933
   HTML: 10269
   CSS: 5700
   Dockerfile: 912
-totalBytes: 2188969
+totalBytes: 2199284
 recent:
   last30d:
-    since: 2026-12-01
-    release: 49
-    mergedPR: 148
-    openPR: 54
-    closedIssue: 112
-    openIssue: 29
-    commit: 144
+    since: 2026-12-02
+    release: 52
+    mergedPR: 152
+    openPR: 69
+    closedIssue: 114
+    openIssue: 28
+    commit: 150
   last60d:
-    since: 2026-11-01
-    release: 83
-    mergedPR: 312
-    openPR: 72
-    closedIssue: 224
-    openIssue: 33
-    commit: 315
+    since: 2026-11-02
+    release: 88
+    mergedPR: 306
+    openPR: 85
+    closedIssue: 226
+    openIssue: 32
+    commit: 321
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 100
-    mergedPR: 443
-    openPR: 73
-    closedIssue: 354
-    openIssue: 33
-    commit: 455
+    mergedPR: 449
+    openPR: 86
+    closedIssue: 351
+    openIssue: 32
+    commit: 461
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 100
-    mergedPR: 575
-    openPR: 73
-    closedIssue: 547
-    openIssue: 35
-    commit: 567
+    mergedPR: 581
+    openPR: 86
+    closedIssue: 550
+    openIssue: 34
+    commit: 573
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 100
-    mergedPR: 816
-    openPR: 73
+    mergedPR: 822
+    openPR: 86
     closedIssue: 1638
-    openIssue: 38
-    commit: 831
+    openIssue: 37
+    commit: 837
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 100
-    mergedPR: 1008
-    openPR: 73
-    closedIssue: 2684
-    openIssue: 40
-    commit: 1456
+    mergedPR: 1014
+    openPR: 86
+    closedIssue: 2688
+    openIssue: 39
+    commit: 1462
 total:
-  release: 246
-  mergedPR: 1008
-  openPR: 73
-  closedIssue: 2686
-  openIssue: 40
-  commit: 1456
+  release: 251
+  mergedPR: 1014
+  openPR: 86
+  closedIssue: 2690
+  openIssue: 39
+  commit: 1462
 ---
 path: /home/runner/.x-repo/github.com/upstash/context7
-collectedAt: 2026-12-31T06:33:53Z
+collectedAt: 2027-01-01T07:02:37Z
 loc:
   TypeScript:
-    code: 40221
-    comments: 3008
-    blanks: 4499
-    files: 236
+    code: 40389
+    comments: 3034
+    blanks: 4522
+    files: 238
   Yaml:
-    code: 8421
-    comments: 6
-    blanks: 883
+    code: 7890
+    comments: 7
+    blanks: 846
     files: 5
   Json:
     code: 2995
@@ -141,15 +141,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 6616
-    blanks: 3087
+    comments: 6630
+    blanks: 3099
     files: 60
 total:
-  code: 58269
-  comments: 9913
-  blanks: 8646
-  files: 377
+  code: 57906
+  comments: 9954
+  blanks: 8644
+  files: 379
 ---
 
 ---
-{"id":502147316,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4d7ij0","tag_name":"@upstash/context7-mcp@4.9.21","target_commitish":"master","name":"@upstash/context7-mcp@4.9.21","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-29T09:26:55Z","updated_at":"2026-12-29T09:27:40Z","published_at":"2026-12-29T09:27:40Z","assets":[],"body":"### Patch Changes\n\n- 0140d29: Add `query` to `get-upgrade-guide`: the tool returns only the changes that match it, or a short overview of the whole upgrade, instead of long pages.\n- 0787f1a: The hosted instructions A/B test leaves out callers with experimental tools: they keep the instructions of those tools.\n- b7915d6: The hosted server can give an experimental tool to a percentage of the callers who did not turn on any. Each tool's percentage starts at 0.","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":505304737,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOPWeNc4eHlah","tag_name":"@upstash/context7-sdk@0.7.2","target_commitish":"master","name":"@upstash/context7-sdk@0.7.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T11:56:45Z","updated_at":"2026-12-31T11:57:40Z","published_at":"2026-12-31T11:57:40Z","assets":[],"body":"### Patch Changes\n\n- 98a38b7: Library search results show each title and description on one line, also when the text contains line breaks."}
