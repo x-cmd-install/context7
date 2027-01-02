@@ -1,0 +1,154 @@
+about:
+  description: "Context7 Platform -- Up-to-date docs for AI agents"
+  license: MIT
+  homepage: https://context7.com
+  head: b289978
+  archived: false
+  latestVersion: "mcpb-v4.9.22"
+  latestRelease: "mcpb-v4.9.22"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:32:57Z
+timeline:
+  created: 2025-03-26
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 67268
+  watcher: 175
+  fork: 3468
+  release: 251
+  contributor: 137
+  pullRequest: 1613
+  issue: 2734
+language:
+  TypeScript: 2168470
+  JavaScript: 13933
+  HTML: 10269
+  CSS: 5700
+  Dockerfile: 912
+totalBytes: 2199284
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 52
+    mergedPR: 140
+    openPR: 74
+    closedIssue: 112
+    openIssue: 32
+    commit: 150
+  last60d:
+    since: 2026-11-03
+    release: 88
+    mergedPR: 291
+    openPR: 91
+    closedIssue: 224
+    openIssue: 36
+    commit: 321
+  last90d:
+    since: 2026-10-04
+    release: 100
+    mergedPR: 449
+    openPR: 92
+    closedIssue: 348
+    openIssue: 36
+    commit: 461
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 577
+    openPR: 92
+    closedIssue: 549
+    openIssue: 38
+    commit: 573
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 816
+    openPR: 92
+    closedIssue: 1632
+    openIssue: 41
+    commit: 837
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 1014
+    openPR: 92
+    closedIssue: 2689
+    openIssue: 43
+    commit: 1462
+total:
+  release: 251
+  mergedPR: 1014
+  openPR: 92
+  closedIssue: 2691
+  openIssue: 43
+  commit: 1462
+---
+path: /home/runner/.x-repo/github.com/upstash/context7
+collectedAt: 2027-01-02T06:33:00Z
+loc:
+  TypeScript:
+    code: 40389
+    comments: 3034
+    blanks: 4522
+    files: 238
+  Yaml:
+    code: 7890
+    comments: 7
+    blanks: 846
+    files: 5
+  Json:
+    code: 2995
+    comments: 0
+    blanks: 0
+    files: 39
+  Tsx:
+    code: 2065
+    comments: 88
+    blanks: 91
+    files: 8
+  JavaScript:
+    code: 465
+    comments: 64
+    blanks: 16
+    files: 15
+  Html:
+    code: 150
+    comments: 0
+    blanks: 5
+    files: 3
+  Css:
+    code: 136
+    comments: 20
+    blanks: 5
+    files: 1
+  Svg:
+    code: 55
+    comments: 0
+    blanks: 0
+    files: 8
+  Jsx:
+    code: 46
+    comments: 3
+    blanks: 5
+    files: 1
+  Dockerfile:
+    code: 18
+    comments: 6
+    blanks: 6
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6630
+    blanks: 3099
+    files: 60
+total:
+  code: 57906
+  comments: 9954
+  blanks: 8644
+  files: 379
+---
+
+---
